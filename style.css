@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.main_box {
+    background: url(photo.jpg);
+    background-size: cover;
+    height: 100vh;
+}
+
+.btn_one {
+    color: #ffffff;
+    font-size: 25px;
+    position: absolute;
+    left: 15px;
+    line-height: 50px;
+    cursor: pointer;
+}
+
+.sidebar_menu {
+    position: fixed;
+    left: -290px;
+    height: 100vh;
+    width: 250px;
+    background-color: rgb(94, 96, 98);
+    box-shadow: 0 0 10px rgb(176, 171, 171);
+    opacity: 0.89;
+    transition: all 0.2s linear;
+}
+
+.sidebar_menu .logo {
+    width: 100%;   
+    height: 60px;
+    box-shadow: 0 1px 10px rgb(176, 171, 171);
+    
+}
+
+.sidebar_menu .logo a {
+    color: azure;
+    position: absolute;
+    top: 10px;
+    margin-left: 10px;
+    line-height: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 24px;
+    
+}
+
+.btn_two {
+    position: absolute;
+    top: 10px;
+    line-height: 55px;
+    color: rgb(197, 194, 200);
+    left: 220px;
+    font-size: 25px;
+    opacity: 1;
+    cursor: pointer;
+}
+
+.sidebar_menu .menu {
+    color: white;
+    position: absolute;
+    width: 100%;
+    text-decoration: none;
+    top: 70px;
+    
+}
+
+.sidebar_menu .menu li {
+    position: relative;
+    padding: 15px;
+    left: 2;
+    list-style: none;
+}
+
+.sidebar_menu .menu a {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    text-decoration: none;
+    padding-left: 4px;
+}
+
+.social_media {
+    position: absolute;
+    bottom: 5%;
+    left: 25%;
+     
+}
+
+.social_media a {
+    color: azure;
+    padding: 2px;
+    opacity: 0.6;
+}
+
+#check {
+    display: none;
+}
+
+.sidebar_menu .menu li:hover {
+    box-shadow: 0 0 10px rgb(176, 171, 171); 
+}
+
+.btn_one:hover {
+    font-size: 30px;
+}
+
+.btn_two:hover {
+    font-size: 30px;
+}
+
+.social_media a:hover {
+    font-size: large;
+    opacity: 1;
+}
+
+#check:checked ~ .sidebar_menu {
+    left: 0;
+}
+
+#check:checked ~ .btn_one {
+    opacity: 0;
+}
